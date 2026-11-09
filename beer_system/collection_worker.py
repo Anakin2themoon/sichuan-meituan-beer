@@ -4,6 +4,8 @@ import os
 from .collection_queue import claim, finish, checkpoint
 from .device_gate import assert_device_allowed
 from .store import rows
+from .collection_control import assert_collection_enabled
+from .targeted_policy import validate_targeted_policy
 
 
 def dispatch(task):
@@ -33,6 +35,8 @@ def dispatch(task):
 
 
 def run_collection_once():
+    assert_collection_enabled()
+    validate_targeted_policy()
     device=os.environ['ANDROID_UDID']
     assert_device_allowed(device)
     task=claim(device)

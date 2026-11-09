@@ -10,6 +10,8 @@ from .store import connect,rows,digest,now
 from .sampling import seed_sampling_plan
 from .location_navigation import AddressTarget
 from .device_gate import assert_device_allowed,gate_path
+from .collection_control import assert_collection_enabled
+from .targeted_policy import validate_targeted_policy
 
 
 def sync_menu_backlog():
@@ -65,6 +67,8 @@ def record_step(batch,target,stage,result):
 def collect_province(city_code=None,channel='food',limit=1,*,execute=False):
     targets=plan_targets(city_code,channel,limit)
     if not execute:return {'execute':False,'targets':targets,'auto_running':False,'menus_completed':0}
+    assert_collection_enabled()
+    validate_targeted_policy({'max_pages_per_target': 3})
     if channel!='food':return {'status':'needs_review','reason':'flash_native_adapter_unverified','actions':0}
     udid=os.environ.get('ANDROID_UDID')
     if not udid:raise ValueError('configured_device_required')

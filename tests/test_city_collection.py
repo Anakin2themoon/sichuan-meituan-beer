@@ -17,6 +17,7 @@ def test_sichuan_city_plan_is_complete_dictionary_without_starting_app():
 
 def fake_targets(monkeypatch,count):
     monkeypatch.setenv('ANDROID_UDID','test-device')
+    monkeypatch.setattr(module,'assert_collection_enabled',lambda:None)
     districts=module.rows("SELECT code,name FROM areas WHERE parent_code='510100' AND level='district' ORDER BY code LIMIT ?",(count,))
     monkeypatch.setattr(module,'district_targets',lambda *a,**kw:[{**d,'city_name':'成都市','query':'公共商场'} for d in districts])
     monkeypatch.setattr(module,'route_to_food',lambda:None)
@@ -54,6 +55,14 @@ def test_verification_stops_all_remaining_regions(tmp_path,monkeypatch):
 def test_reject_wrong_province_city_and_excessive_limits():
     with pytest.raises(ValueError):module.district_targets('110100')
     with pytest.raises(ValueError):module.district_targets(limit=100)
+
+
+def test_paused_city_execution_stops_before_run_record(monkeypatch):
+    from beer_system.collection_control import CollectionPaused
+    monkeypatch.setattr(module,'assert_collection_enabled',lambda:(_ for _ in ()).throw(CollectionPaused('paused')))
+    before=len(rows('SELECT * FROM city_collection_runs'))
+    with pytest.raises(CollectionPaused):module.collect_city(execute=True)
+    assert len(rows('SELECT * FROM city_collection_runs'))==before
 
 
 def test_all_products_scope_does_not_apply_beer_filter(tmp_path,monkeypatch):

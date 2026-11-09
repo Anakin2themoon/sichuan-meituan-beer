@@ -13,6 +13,8 @@ from .flash_shops import collect_shop_search
 from .flash_menu_batch import collect_visible_shop_menus
 from .native_flash import open_public_service,native_flash_after_food
 from .device_gate import assert_device_allowed
+from .collection_control import assert_collection_enabled
+from .targeted_policy import validate_targeted_policy
 
 
 def city_plan():
@@ -64,11 +66,14 @@ def collect_city(city_code='510100',*,limit=20,page_limit=12,include_covered=Fal
         if not set(only_district_codes)<=known:raise ValueError('district_codes_outside_requested_city')
         targets=[t for t in targets if t['code'] in set(only_district_codes)]
     if not execute:return {'execute':False,'targets':targets,'auto_running':False,'coverage_complete':False}
+    assert_collection_enabled()
+    policy = validate_targeted_policy({"max_pages_per_target": page_limit})
     if not 1<=page_limit<=20:raise ValueError('page_limit_requires_1_to_20')
     device=os.environ['ANDROID_UDID'];assert_device_allowed(device)
     run=uuid4().hex;config={'device_id':device,'page_limit':page_limit,'limit':limit,'include_covered':include_covered,'product_scope':product_scope,
                           'menu_shop_limit':menu_shop_limit,'menu_page_limit':menu_page_limit,'native_service_chain':native_service_chain,
-                          'merchant_scope':merchant_scope,'shop_query':shop_query}
+                          'merchant_scope':merchant_scope,'shop_query':shop_query,
+                          'targeted_policy':policy.as_dict()}
     with connect() as db:db.execute('INSERT INTO city_collection_runs VALUES(?,?,\'running\',?,?,?)',
                                    (run,city_code,now(),now(),json.dumps(config)))
     progress:dict[str,Any]={'run_id':run,'city_code':city_code,'status':'running','auto_running':True,

@@ -32,6 +32,9 @@ def test_queue_create_cancel_and_no_auto_execution(monkeypatch):
 def test_worker_records_partial_result_without_retry(monkeypatch):
     monkeypatch.setenv('ANDROID_UDID','synthetic-device')
     import beer_system.collection_worker as worker
+    # This test exercises the worker state machine with a synthetic device;
+    # the real collection pause file must remain authoritative in production.
+    monkeypatch.setattr(worker, 'assert_collection_enabled', lambda: None)
     monkeypatch.setattr(worker,'dispatch',lambda _: {'status':'partial_unverified_end','reason':'step_limit'})
     client.post('/api/v1/collection/tasks',json={'kind':'food_menu','scope_key':'one','payload':{'shop_id':'s','confirmation_id':'c'}})
     response=client.post('/api/v1/collection/run-one')

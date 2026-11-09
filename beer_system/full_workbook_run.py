@@ -12,6 +12,8 @@ from pathlib import Path
 
 from .city_collection import collect_city
 from .device_gate import assert_device_allowed
+from .collection_control import assert_collection_enabled
+from .targeted_policy import validate_targeted_policy
 from .device_lock import device_lock
 from .full_collection_snapshot import checkpoint
 from .region_collection import load_targets, collect_region, failure_kind, write_csv
@@ -139,6 +141,8 @@ def execute(directory, workbook, *, adopt_v3=False):
 
 
 def _execute(directory, workbook, *, adopt_v3=False):
+    assert_collection_enabled()
+    validate_targeted_policy({'max_pages_per_target': 20})
     directory=Path(directory).resolve()
     root=(ROOT/'result').resolve()
     if directory == root or root not in directory.parents:

@@ -119,6 +119,10 @@
 
 ## 实施约束
 
+### 定向采集风控前置（2026-11-09）
+
+任何会产生设备动作或主动请求的定向任务，先通过 `assert_collection_enabled()`、`assert_device_allowed()` 和 `validate_targeted_policy()`。策略要求授权范围可追溯、UI单设备串行、页面/重试预算有界、阻断即停；禁止代理轮换、身份伪装、私有签名重放及验证码/人脸绕过。授权导出和脱敏样本可离线处理，但不能据样例推断批量调用权限。只读规划、CSV汇总和离线测试可以在采集暂停时继续。
+
 - 尽量使用 Python 3.12、FastAPI、SQLAlchemy、Alembic、PostgreSQL、React、TypeScript、Appium、UiAutomator2，Web UI 中文。
 - 所有货币金额 Decimal（API 字符串），采样时间带 Asia/Shanghai 时区；外部 ID 保留字符串。
 - 不在仓库里保存账号密码、授权令牌、收货人/手机号、未脱敏截图/XML。

@@ -13,6 +13,9 @@ def setup_batch(tmp_path,monkeypatch):
     monkeypatch.setattr(module,'ROOT',tmp_path)
     monkeypatch.setattr(module,'load_targets',lambda path:targets)
     monkeypatch.setattr(module,'assert_device_allowed',lambda device:None)
+    # Synthetic execution is explicitly enabled per test; production still
+    # reads data/collection_pause.json and refuses while paused.
+    monkeypatch.setattr(module,'assert_collection_enabled',lambda: None)
     monkeypatch.setattr(module,'checkpoint',lambda *a:dict(fresh_observations=0))
     monkeypatch.setenv('ANDROID_UDID','synthetic-test-device')
     (tmp_path/'data').mkdir()
