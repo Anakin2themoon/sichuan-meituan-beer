@@ -1,0 +1,2 @@
+# Preserve generated result bytes, including CSV BOMs and line endings.
+result/** -text
