@@ -1,0 +1,132 @@
+﻿province,city,sampling_location,store,name,price,original_price,sales,product_discount,full_reduction_activity,coupon,red_packet_amount
+四川省,成都市,暑袜商场,锦澜酒业行,  莱峰曼百香果白啤250ml*1瓶（新老包装）,NULL,6.00,月售2,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,锦澜酒业行,荔枝精酿中式精酿啤酒（10度）1L*1罐,NULL,12.00,月售1,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,一天到晚超市（天府广场店）,沃尼伯格 14°P精酿白啤酒 500ml*3罐,NULL,NULL,月售3,NULL,"[{""threshold"":""199"",""reduction"":""10"",""scope"":""store_order"",""status"":""observed_not_verified"",""raw_text"":""全店满减 | 199减10""}]",NULL,NULL
+四川省,成都市,暑袜商场,一天到晚超市（天府广场店）,燕京啤酒 9°P特制啤酒500ml*12听,NULL,57.00,月售29,NULL,"[{""threshold"":""199"",""reduction"":""10"",""scope"":""store_order"",""status"":""observed_not_verified"",""raw_text"":""全店满减 | 199减10""}]",NULL,NULL
+四川省,成都市,暑袜商场,一天到晚超市（天府广场店）,雪花 8°P勇闯天涯啤酒500ml/听,NULL,6.50,月售500+,NULL,"[{""threshold"":""199"",""reduction"":""10"",""scope"":""store_order"",""status"":""observed_not_verified"",""raw_text"":""全店满减 | 199减10""}]",NULL,NULL
+四川省,成都市,暑袜商场,一天到晚超市（天府广场店）,0雪花啤酒 12°P经典沈阳老雪花640ml啤酒,NULL,13.50,月售10,NULL,"[{""threshold"":""199"",""reduction"":""10"",""scope"":""store_order"",""status"":""observed_not_verified"",""raw_text"":""全店满减 | 199减10""}]",NULL,NULL
+四川省,成都市,暑袜商场,一天到晚超市（天府广场店）,0青岛啤酒10°P经典啤酒500ml/听听装小酒,NULL,7.20,月售17,NULL,"[{""threshold"":""199"",""reduction"":""10"",""scope"":""store_order"",""status"":""observed_not_verified"",""raw_text"":""全店满减 | 199减10""}]",NULL,NULL
+四川省,成都市,暑袜商场,一天到晚超市（天府广场店）,0青岛啤酒 10°P经典啤酒 500ml*3听 聚餐常备酒水组合装酒体饱满醇厚,NULL,NULL,月售2,NULL,"[{""threshold"":""199"",""reduction"":""10"",""scope"":""store_order"",""status"":""observed_not_verified"",""raw_text"":""全店满减 | 199减10""}]",NULL,NULL
+四川省,成都市,暑袜商场,全家便利店,  德国保拉纳 小麦啤酒（清爽型）500ml/罐,NULL,13.50,月售39,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,沃玛希精品超市,佰林熊 8度原浆精酿啤酒青岛风味 1.5L/桶,NULL,12.80,月售200+,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,全家便利店,雪花 勇闯天涯啤酒 500ml/罐,NULL,5.50,月售65,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,优布劳精酿酒馆,优布劳精酿.百香果凤梨啤酒1.5L装,NULL,69.00,月售100+,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,富乐嘉超市,  雪花啤酒（Snowbeer）勇闯天涯 500ml*12罐/箱,NULL,60.00,月售1000+,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,小柴购超市,  青岛啤酒10°P经典啤酒500ml/听听装小酒,NULL,7.20,月售99,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,酒一巷,青岛原浆 精酿2L/桶,NULL,46.00,月售1,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,酒乐兹,  百威 3.5°P 0.0%无醇啤酒 330ml/罐,NULL,7.20,月售53,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,宅当家超市,重庆啤酒 8°P 33啤酒 500ml*12罐,NULL,46.60,NULL,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,松鼠便利,  青岛啤酒 茉莉花味白啤9度500ml/罐,NULL,8.90,月售46,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,全家便利店,  百威 啤酒 500ml/罐,NULL,9.80,月售20,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,苏宁悦享会,雪花 8°P勇闯天涯啤酒 500ml/听（新老包装随机）,NULL,5.50,月售800+,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,富乐嘉超市,雪花啤酒（Snowbeer）勇闯天涯 500ml/罐,NULL,5.50,月售12,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,全家便利店,  雪花 勇闯天涯啤酒 500ml/罐,NULL,5.50,月售10,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,小柴购超市,  青岛啤酒 10°P经典啤酒 500ml*3听 聚餐常备酒水组合装酒体饱满醇厚,NULL,22.80,月售2,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,酒一巷,宝华利原味 无酿无酒精0度啤酒 330ml*24瓶/箱,NULL,249.90,月售7,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,满易达超市,青岛啤酒 TSINGTAO 8°P清醇啤酒 500ml/罐,NULL,6.50,月售100+,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,熊猫很忙精品超市,佰林熊 8度原浆精酿啤酒1.5L/桶青岛风味生扎鲜啤,NULL,10.80,月售73,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,松鼠便利,沃尼伯格 14度精酿白啤 500ml*3罐,NULL,19.50,月售100+,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,松鼠便利,  青岛啤酒 11°P白啤500ml*3听 精酿啤酒,NULL,24.90,月售92,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,宅当家超市,燕京 U8特酿8°P啤酒 500ml/罐,NULL,NULL,NULL,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,小柴购超市,雪花啤酒 8°P清爽啤酒500ml/听 全麦口感,NULL,5.00,月售85,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,富乐嘉超市,  雪花 8°P勇闯天涯啤酒 500ml*12罐/箱,NULL,60.00,月售81,NULL,NULL,NULL,NULL
+四川省,成都市,暑袜商场,全家便利店,雪花   勇闯天涯SuperX听装啤酒  500ml,NULL,6.90,月售7,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,小鲸超市,燕京U8 8°P优爽小度特酿啤酒 500ml*12罐/箱,NULL,55.00,月售300+,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,8907.c超市酒类直供,  燕京U8啤酒8°P优爽小度特酿500ml*12罐,NULL,68.00,月售1,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,新越超市,雪花 8°P勇闯天涯啤酒 500ml/听,NULL,NULL,月售68,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,松鼠便利,  六只天鹅 原浆精酿啤酒2L/桶 低苦感清爽微醺,NULL,26.80,月售46,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,宅当家超市,  乌苏秘酿小麦精酿 11.5°P 原浆啤酒1L*6瓶/箱,NULL,136.80,月售13,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,小鲸超市,  青岛啤酒 经典10°P啤酒 500ml*12听,NULL,78.00,月售44,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,小鲸超市,【勇闯12瓶】雪花 勇闯天涯啤酒8度 500ml*12听/箱,NULL,69.00,月售400+,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,松鼠便利,  青岛啤酒 11°P白啤500ml*3听 精酿啤酒,NULL,24.90,月售33,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,犀牛百货,佰林熊原浆精酿8°P新鲜啤酒桶装青岛风味 1.5L/桶,NULL,13.80,月售15,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,8907.c超市酒类直供,燕京啤酒U8优爽小度特酿8°P啤酒 500ml*12听,NULL,68.00,月售6,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,松鼠便利,  雪花 清爽8°P啤酒 500ml*12听,NULL,53.90,月售100+,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,新越超市,雪花8°P纯生匠心营造啤酒500ml*6听/箱,NULL,50.00,月售6,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,犀牛百货,【6罐】胖东来 12°P精酿小麦啤酒 500ml/听,NULL,58.80,月售47,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,犀牛百货,【整箱】沃尼伯格 14°P全麦白啤酒 500ml*12罐/箱,NULL,68.00,月售17,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,共橙24小时超市,【囤战夜宵包】 贝特幂 原浆全麦啤酒 1.5L/桶*2,NULL,15.00,月售9,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,松鼠便利,  青岛啤酒 茉莉花味白啤9度500ml/罐,NULL,8.90,月售46,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,新越超市,雪花勇闯天涯8°P啤酒 500ml*12瓶/整箱装,NULL,68.00,月售4,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,小鲸超市,【整件】 百威 9.7°P啤酒 460ml*12瓶/箱,NULL,77.53,月售100+,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,松鼠便利,  青岛啤酒白啤11度500ml/罐,NULL,7.90,月售28,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,松鼠便利,  杰克熊猫 10.2°P龙井小麦精酿啤酒1L/瓶,NULL,19.90,月售12,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,8907.c超市酒类直供,乐堡TUBORG 8°P啤酒 500ml*12听 整箱装,NULL,75.00,月售6,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,宅当家超市,  雪花啤酒 勇闯天涯500ml*12罐 新老包装随机 无整件发散装（无奖不兑奖）,NULL,65.00,月售400+,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,松鼠便利,  奢莉 冰镇葡萄精酿 1L/罐,NULL,NULL,月售10,NULL,NULL,NULL,NULL
+四川省,自贡市,华商国际城,松鼠便利,嘉士伯 乐堡8°P啤酒495ml*12瓶,NULL,69.90,月售2,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,泰山原浆啤酒,泰山原浆 12度精酿 现打鲜啤1L装,NULL,40.00,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,共橙24小时超市,【6 罐装】 贝特幂 8度啤酒 500ml*6罐 低温冷灌,NULL,23.50,月售29,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,松鼠便利,  六只天鹅 原浆精酿啤酒2L/桶 低苦感清爽微醺,NULL,26.80,月售73,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,松鼠便利,燕京 U8优爽8°P小度特酿啤酒500ml*12瓶/箱不兑奖,NULL,78.00,月售200+,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,乐又达·快送超市,  【整箱瓶装】嘉士伯乐堡 8°P啤酒 495ml*12瓶/箱,NULL,NULL,月售200+,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,小虎仓储超市,  百威 9.7°P啤酒 500ml/听,NULL,11.88,月售20,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,松鼠便利,  青岛啤酒 0.0%白啤无醇5度330ml*6罐,NULL,39.90,月售26,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,犀牛百货,  【6罐】胖东来 12°P精酿小麦啤酒 500ml/听,NULL,58.80,月售50,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,泰山原浆啤酒,  泰山原浆啤酒10度现打鲜啤精酿*2L装,NULL,79.00,月售5,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,熊猫很忙精品超市,佰林熊 8度原浆精酿啤酒1.5L/桶青岛风味生扎鲜啤,NULL,10.80,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,犀牛百货,【整箱】乐堡 8°P听装乐堡啤酒 500ml*12听/（不兑奖）XN,NULL,88.00,月售4,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,泰山原浆啤酒,  泰山原浆啤酒 10度7天精酿鲜啤720ml*6瓶,NULL,119.00,月售2,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,小虎仓储超市,  青岛啤酒 轻干零糖8°P啤酒 500ml/听,NULL,7.50,月售500+,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,松鼠便利,  乌苏 夺命大红乌苏11°P罐装啤酒500ml*6罐/组,NULL,45.80,月售23,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,泰山原浆啤酒,泰山原浆10度德式小麦现打精酿4L/桶,NULL,158.00,月售2,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,犀牛百货,  保拉纳（柏龙）德国风味经典小麦白啤12.5°P 500ml/罐,NULL,13.80,月售8,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,共橙24小时超市,贝特幂 原浆全麦啤酒 1.5L*2桶 28天发酵,NULL,13.80,月售20,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,松鼠便利,  青岛啤酒 0.0%白啤无醇 5度330ml/罐,NULL,6.90,月售26,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,松鼠便利,  奢莉 冰镇葡萄精酿 1L/罐,NULL,16.90,月售36,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,松鼠便利,喜力 星银9.5度啤酒 500ml*12罐,NULL,95.80,月售6,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,泰山原浆啤酒,  泰山原浆啤酒10度百香果味原浆精酿330ml*1罐,NULL,NULL,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,小虎仓储超市,燕京 8°P燕京U8优爽小度特酿啤酒 500ml/瓶,NULL,11.90,月售200+,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,犀牛百货,朝日Asahi 10.9°P超爽辛口啤酒 500ml*6罐 XN,NULL,56.80,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,共橙24小时超市,  沃尼伯格 14°P全麦精酿白啤酒 500ml/罐,NULL,5.00,月售18,NULL,NULL,NULL,NULL
+四川省,乐山市,世豪广场,泰山原浆啤酒,  泰山原浆啤酒10度百香果味原浆精酿330ml*6罐,NULL,60.00,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,  雪花 清爽8°P啤酒 500ml*12罐/箱 黄啤,NULL,NULL,月售7,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,乐堡 8度啤酒黄啤 500ml*12罐/箱 需要冷冻备注,NULL,63.00,月售10,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【囤战夜宵包】贝特幂 精酿白啤 500ml/瓶*2+0糖原浆皮尔森 500ml/罐*1,NULL,15.80,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【囤战夜宵包】 贝特幂 原浆全麦啤酒 1.5L/桶*2,NULL,15.00,月售3,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,  乌苏啤酒 乌苏秘酿11.5°P啤酒 1l/桶,NULL,18.00,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,乐山牌佛手柑青柠中式精酿啤酒500ml,NULL,9.00,月售2,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【精酿啤酒】六只天鹅 原浆精酿啤酒 1L/罐 4.5%vol,NULL,16.90,月售1,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,哈尔滨 醇萃啤酒 500ml*6罐/箱,NULL,30.00,月售54,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,  福佳 11.7°P漾漾蜜桃果味啤酒 248ml/瓶,NULL,8.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【精酿升级】原浆组合（六只天鹅 2升/桶+麦克雷 500ml/罐）,NULL,56.70,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【花生配酒】贝特幂 原浆全麦啤酒 1.5L/桶+百世兴 酒鬼花生原味 65g/袋,NULL,11.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,雪花啤酒 12°P经典老雪花黄啤 640ml*12瓶/箱,NULL,95.80,月售2,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【整箱】燕京U8 优爽小度特酿啤酒 500ml*12瓶/箱 8°P黄啤,NULL,79.00,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,  福佳Hoegaarden 10°P覆盆子玫瑰红啤酒 248ml/瓶,NULL,8.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【囤战夜宵包】贝特幂 原浆全麦啤酒 1.5L/桶*4,NULL,27.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,  青岛啤酒TSINGTAO 11°P白啤 500ml*12听/箱,NULL,83.00,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,保拉纳 德国进口小麦白啤酒12.5°P 500ml*3罐,NULL,34.50,月售5,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,  Hoegaarden 11.7°P白啤酒 275ml*24瓶/箱,NULL,158.00,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【3罐】六只天鹅 原浆精酿啤酒 1L*3罐 酒精度4.5%vol,NULL,47.50,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【整箱啤酒】百威啤酒 9.7°P经典淡色拉格啤酒瓶装 460ml*12瓶/箱 清爽纯正口感,NULL,69.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,  福佳 11.7°P漾漾蜜桃啤酒 248ml*24瓶/箱,NULL,158.00,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,贝特幂 原浆全麦啤酒 1.5L*2桶 28天发酵,NULL,13.80,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【花生配酒】贝特幂 原浆全麦啤酒 1.5L/桶+轻松一磕 酒鬼花生椒盐味 130g/袋,NULL,12.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,厉臣省钱超市,【6罐】麒麟 11°P一番榨系列黄啤 500ml*6罐,NULL,52.50,月售4,NULL,NULL,NULL,NULL
+四川省,乐山市,德胜广场,金森生活超市,  福佳 11.7°P白啤啤酒 275ml/瓶,NULL,7.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,  雪花 勇闯天涯8°P啤酒 450ml/罐,NULL,5.50,月售39,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,贝特幂 茉莉花茶中式精酿啤酒10°P 1L/罐,NULL,10.90,月售25,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【啤酒】燕京U8 500ml/瓶 8°P黄啤 冰镇可选,NULL,7.50,月售22,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【6瓶】燕京U8 优爽小度特酿啤酒 500ml*6瓶 8°P黄啤,NULL,41.50,月售8,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【2.5L装】百香果原浆啤酒 1.5L*1桶+崂山 8°P清爽啤酒 500ml*2罐,NULL,17.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,  【12罐】麒麟 11°P一番榨啤酒 500ml*12罐  纯麦芽酿造麦香浓郁干净清爽,NULL,82.50,月售10,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,  沃尼伯格 14°P全麦精酿白啤酒 500ml/罐,NULL,5.00,月售32,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,  【整箱】崂山 8°P黄啤 500ml*12罐/箱,NULL,39.90,月售9,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【精酿啤酒】贝特幂 0糖皮尔森 500ml/罐 原浆全麦 12°P,NULL,4.50,月售13,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,贝特幂 百香果原浆啤酒 1.5L*2桶,NULL,15.80,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【3桶】贝特幂 百香果原浆啤酒 1.5L*3桶,NULL,23.50,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,  金星 红心草莓中式精酿啤酒 1L/罐,NULL,18.90,月售3,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【整箱】燕京啤酒 9°P特制啤酒 500ml*12罐/箱,NULL,45.00,月售13,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,  【整箱啤酒】青岛啤酒 经典10°P 500ml*12罐,NULL,65.00,月售1,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,贝特幂 百香果原浆啤酒 1.5L/桶 大桶果啤,NULL,8.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【2.5L精酿】百香果原浆啤酒 1.5L*1桶+茉莉花茶啤酒1L*1罐,NULL,19.80,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【啤酒】 Asahi朝日 啤酒3.5° 500ml/罐 精酿,NULL,10.80,月售1,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【2.5L精酿】百香果原浆啤酒 1.5L*1桶+德式小麦精酿啤酒 1L*1罐,NULL,19.80,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【啤酒卤味】百香果原浆啤酒 1.5L*1桶+贝特幂 老卤鸭心（香辣） 20g*5个,NULL,14.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【囤战夜宵包】贝特幂 精酿白啤 500ml/瓶*2+0糖原浆皮尔森 500ml/罐*1,NULL,15.80,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【3瓶】乐堡啤酒 8°P 495ml*3瓶 黄啤 嘉士伯出品,NULL,17.80,月售10,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,  【6罐】崂山 8°P啤酒 500ml*6罐,NULL,19.80,月售3,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,  奢莉 10°P冰镇西瓜精酿啤酒 1L/瓶,NULL,16.80,月售9,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,【2.5L装】百香果原浆啤酒 1.5L*1桶+雪花 清爽8°P 500ml*2罐,NULL,17.90,NULL,NULL,NULL,NULL,NULL
+四川省,乐山市,麦点商场,惠宜选超市,贝特幂 茉莉花茶中式精酿啤酒10°P 1L*3,NULL,44.70,NULL,NULL,NULL,NULL,NULL

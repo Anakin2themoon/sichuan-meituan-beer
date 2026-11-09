@@ -1,0 +1,3 @@
+﻿province,city,sampling_location,store,name,price,original_price,sales,product_discount,full_reduction_activity,coupon,red_packet_amount,status,reason,checks
+四川省,乐山,金盛商业广场,佳佳超市（井研店）,燕京U8 8°P优爽小度特酿啤酒 500ml/瓶,NULL,NULL,月售39,NULL,NULL,NULL,NULL,pending_recheck,default_immediate_buy_not_available:凑单购买,2
+四川省,乐山,金盛商业广场,佳佳超市（井研店）,重庆啤酒 8°P鲜醇 500ml/罐,NULL,NULL,月售7,NULL,NULL,NULL,NULL,pending_recheck,default_immediate_buy_not_available:凑单购买,2

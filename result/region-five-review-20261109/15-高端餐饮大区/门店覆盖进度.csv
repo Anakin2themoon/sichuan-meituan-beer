@@ -1,0 +1,14 @@
+﻿target_id,region,province,city,store,source_row,status,attempts,reason,menu_end_verified,categories_end_verified,all_variants_verified
+4941aca5bf80:高端餐饮大区:10,高端餐饮大区,四川省,成都,亿酒堡（青白江万达店）,10,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:11,高端餐饮大区,四川省,成都,亿酒堡（麓山店）,11,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:12,高端餐饮大区,四川省,成都,酒老虎（成都郫筒店）,12,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:13,高端餐饮大区,四川省,成都,酒老虎（郫都红光店）,13,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:14,高端餐饮大区,四川省,成都,酒老虎（青羊光华店）,14,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:2,高端餐饮大区,四川省,成都,亿酒堡（东站店）,2,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:3,高端餐饮大区,四川省,成都,亿酒堡（大丰店）,3,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:4,高端餐饮大区,四川省,成都,亿酒堡（大湾区店）,4,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:5,高端餐饮大区,四川省,成都,亿酒堡（大面店）,5,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:6,高端餐饮大区,四川省,成都,亿酒堡（太平园店）,6,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:7,高端餐饮大区,四川省,成都,亿酒堡（川大店）,7,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:8,高端餐饮大区,四川省,成都,亿酒堡（超线公园店）,8,pending,0,NULL,False,False,False
+4941aca5bf80:高端餐饮大区:9,高端餐饮大区,四川省,成都,亿酒堡（金融城店）,9,pending,0,NULL,False,False,False

@@ -1,0 +1,3 @@
+﻿province,city,sampling_location,store,name,price,original_price,sales,product_discount,full_reduction_activity,coupon,red_packet_amount,target_id,variant,price_basis,minimum_order_gap,missing_fields,cart_evidence_id
+四川省,成都,环贸ICD,酒时送·啤酒·红酒.洋酒（天府广场店）,【日本进口】麒麟一番榨无糖啤酒 500ml/罐,9.8,18,NULL,8.2,NULL,NULL,NULL,4941aca5bf80:成都大区:665,常温,cart_goods_before_unverified_discounts,35.2,"[""full_reduction_activity"",""coupon"",""red_packet_amount""]",98e252ff1b374eff8da67484c43129f7
+四川省,成都,新中兴购物广场,酒时送·啤酒·红酒.洋酒（天府广场店）,【日本进口】麒麟一番榨无糖啤酒 500ml/罐,9.8,18,月售51,8.2,NULL,NULL,NULL,4941aca5bf80:成都大区:665,冰镇,cart_goods_before_unverified_discounts,16,"[""full_reduction_activity"",""coupon"",""red_packet_amount""]",1684e1e5b95241a1a0e91c270aeb3472

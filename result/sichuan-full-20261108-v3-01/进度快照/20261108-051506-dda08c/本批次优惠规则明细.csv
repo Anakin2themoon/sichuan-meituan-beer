@@ -1,0 +1,51 @@
+﻿target_id,observation_id,evidence_id,fetched_at,promotion_type,raw_text,threshold,face_amount,scope,verification_status
+NULL,1496f32772ba13eeb64500ee,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,1496f32772ba13eeb64500ee,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,好友助力券,NULL,NULL,unknown,observed_not_verified
+NULL,1496f32772ba13eeb64500ee,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,￥2 | 全店满35可用,35,2,store_order,observed_not_verified
+NULL,1496f32772ba13eeb64500ee,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,￥5 | 全店满79可用,79,5,store_order,observed_not_verified
+NULL,1496f32772ba13eeb64500ee,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,5aa4c748d652ef4902e4c36b,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,5aa4c748d652ef4902e4c36b,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,好友助力券,NULL,NULL,unknown,observed_not_verified
+NULL,5aa4c748d652ef4902e4c36b,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,￥2 | 全店满35可用,35,2,store_order,observed_not_verified
+NULL,5aa4c748d652ef4902e4c36b,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,￥5 | 全店满79可用,79,5,store_order,observed_not_verified
+NULL,5aa4c748d652ef4902e4c36b,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,a47447760ffbd59ca0e844c8,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,a47447760ffbd59ca0e844c8,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,好友助力券,NULL,NULL,unknown,observed_not_verified
+NULL,a47447760ffbd59ca0e844c8,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,￥2 | 全店满35可用,35,2,store_order,observed_not_verified
+NULL,a47447760ffbd59ca0e844c8,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,￥5 | 全店满79可用,79,5,store_order,observed_not_verified
+NULL,a47447760ffbd59ca0e844c8,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,cfe8cbd92c3dd1d11a6eb409,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,cfe8cbd92c3dd1d11a6eb409,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,好友助力券,NULL,NULL,unknown,observed_not_verified
+NULL,cfe8cbd92c3dd1d11a6eb409,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,￥2 | 全店满35可用,35,2,store_order,observed_not_verified
+NULL,cfe8cbd92c3dd1d11a6eb409,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,￥5 | 全店满79可用,79,5,store_order,observed_not_verified
+NULL,cfe8cbd92c3dd1d11a6eb409,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,095e9e91b2c88000a3054895,47f0560a4ac14bf8b7b8c2dec82b73c5,2026-11-08T05:02:45+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,095e9e91b2c88000a3054895,47f0560a4ac14bf8b7b8c2dec82b73c5,2026-11-08T05:02:45+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,6a495e3fb85cbe5b51c4dc11,47f0560a4ac14bf8b7b8c2dec82b73c5,2026-11-08T05:02:45+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,6a495e3fb85cbe5b51c4dc11,47f0560a4ac14bf8b7b8c2dec82b73c5,2026-11-08T05:02:45+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,e43dd0a6f0572c00693ed662,47f0560a4ac14bf8b7b8c2dec82b73c5,2026-11-08T05:02:45+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,e43dd0a6f0572c00693ed662,47f0560a4ac14bf8b7b8c2dec82b73c5,2026-11-08T05:02:45+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,236665e8fdd10d22285c8123,753f52683a3d4224a6ef1e3e59171df1,2026-11-08T05:02:56+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,236665e8fdd10d22285c8123,753f52683a3d4224a6ef1e3e59171df1,2026-11-08T05:02:56+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,3fea040268403794060428ad,753f52683a3d4224a6ef1e3e59171df1,2026-11-08T05:02:56+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,3fea040268403794060428ad,753f52683a3d4224a6ef1e3e59171df1,2026-11-08T05:02:56+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,71b0ea10826b1e63d0c19874,753f52683a3d4224a6ef1e3e59171df1,2026-11-08T05:02:56+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,71b0ea10826b1e63d0c19874,753f52683a3d4224a6ef1e3e59171df1,2026-11-08T05:02:56+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,33e42f123c52047036a21918,e7512d5656c042a7857ce1f4371a6bbe,2026-11-08T05:03:06+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,33e42f123c52047036a21918,e7512d5656c042a7857ce1f4371a6bbe,2026-11-08T05:03:06+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,cf99baf27c464e229a6c24a2,e7512d5656c042a7857ce1f4371a6bbe,2026-11-08T05:03:06+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,cf99baf27c464e229a6c24a2,e7512d5656c042a7857ce1f4371a6bbe,2026-11-08T05:03:06+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,33932ac63aff34cbc68d3e40,44daf9fd96eb451ab2837a45343d33de,2026-11-08T05:03:17+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,33932ac63aff34cbc68d3e40,44daf9fd96eb451ab2837a45343d33de,2026-11-08T05:03:17+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,6ba96374642a19dad0e5a934,e5add013995f4d14a9f6cc43cab2de9a,2026-11-08T05:05:18+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,6ba96374642a19dad0e5a934,e5add013995f4d14a9f6cc43cab2de9a,2026-11-08T05:05:18+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,0e26e6a4f84e4de6bbf63668,d3bd97d04bb64721b1b0ff8008629d1d,2026-11-08T05:05:29+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,0e26e6a4f84e4de6bbf63668,d3bd97d04bb64721b1b0ff8008629d1d,2026-11-08T05:05:29+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,7acf44bce10b3b812b170278,d3bd97d04bb64721b1b0ff8008629d1d,2026-11-08T05:05:29+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,7acf44bce10b3b812b170278,d3bd97d04bb64721b1b0ff8008629d1d,2026-11-08T05:05:29+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,344bf00156ab538e2a5835e7,9862b78e7fec49f9aca3e25bf5619df7,2026-11-08T05:05:38+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,344bf00156ab538e2a5835e7,9862b78e7fec49f9aca3e25bf5619df7,2026-11-08T05:05:38+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,6d594a4d78fcb4efabd23423,9862b78e7fec49f9aca3e25bf5619df7,2026-11-08T05:05:38+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,6d594a4d78fcb4efabd23423,9862b78e7fec49f9aca3e25bf5619df7,2026-11-08T05:05:38+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,8810d560e5422e239d66ada7,9862b78e7fec49f9aca3e25bf5619df7,2026-11-08T05:05:38+08:00,full_reduction,满199减10,199,10,visible_rule_scope_unverified,observed_not_verified
+NULL,8810d560e5422e239d66ada7,9862b78e7fec49f9aca3e25bf5619df7,2026-11-08T05:05:38+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified

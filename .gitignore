@@ -13,7 +13,13 @@ data/*
 !data/.gitkeep
 
 # Local collection outputs and customer input workbooks
-result/
+result/**
+!result/
+!result/**/
+!result/*.csv
+!result/**/*.csv
+!result/**/*.mjs
+result/**/node_modules/**
 *.xlsx
 *.xls
 *.log

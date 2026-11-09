@@ -1,0 +1,5 @@
+﻿target_id,region,province,city,store,source_row,status,attempts,reason,menu_end_verified,categories_end_verified,all_variants_verified
+4941aca5bf80:夜场大区:2,夜场大区,四川省,成都,酒速侠（东区音乐公园店）,2,pending,0,NULL,False,False,False
+4941aca5bf80:夜场大区:3,夜场大区,四川省,成都,酒速侠（双流迎春路店）,3,pending,0,NULL,False,False,False
+4941aca5bf80:夜场大区:4,夜场大区,四川省,成都,酒速侠（建设路店）,4,pending,0,NULL,False,False,False
+4941aca5bf80:夜场大区:5,夜场大区,四川省,成都,酒速侠（蜀汉店）,5,pending,0,NULL,False,False,False

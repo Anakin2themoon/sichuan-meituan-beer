@@ -1,0 +1,5 @@
+﻿target_id,region,province,city,store,source_row,status,attempts,reason,menu_end_verified,categories_end_verified,all_variants_verified
+4941aca5bf80:遂宁销售大区:2,遂宁销售大区,四川省,成都,松鼠快购超市（华府店）,2,pending,0,NULL,False,False,False
+4941aca5bf80:遂宁销售大区:3,遂宁销售大区,四川省,成都,松鼠快购超市（新都店）,3,pending,0,NULL,False,False,False
+4941aca5bf80:遂宁销售大区:4,遂宁销售大区,四川省,成都,松鼠快购超市（红光店）,4,pending,0,NULL,False,False,False
+4941aca5bf80:遂宁销售大区:5,遂宁销售大区,四川省,成都,松鼠快购超市（郫县店）,5,pending,0,NULL,False,False,False

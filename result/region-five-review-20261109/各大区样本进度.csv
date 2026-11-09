@@ -1,0 +1,16 @@
+﻿region,source_rows,requested,observed,complete,pending,status,reason,directory
+乐山大区,52,5,5,3,2,sample_complete,requested_fresh_sample_quota_reached,result\region-five-review-20261109\01-乐山大区
+内江大区,73,5,5,5,0,sample_complete,requested_fresh_sample_quota_reached,result\region-five-review-20261109\02-内江大区
+南充大区,122,5,0,0,0,blocked,device_blocked_manual_review_required:platform_access_error_H403,result\region-five-review-20261109\03-南充大区
+夜场大区,4,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\04-夜场大区
+宜宾大区,101,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\05-宜宾大区
+德阳大区,81,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\06-德阳大区
+成都大区,780,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\07-成都大区
+攀枝花大区,29,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\08-攀枝花大区
+绵阳大区,89,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\09-绵阳大区
+西昌大区,34,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\10-西昌大区
+达州大区,58,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\11-达州大区
+遂宁大区,63,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\12-遂宁大区
+遂宁销售大区,4,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\13-遂宁销售大区
+雅安大区,23,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\14-雅安大区
+高端餐饮大区,13,5,0,0,0,prepared,not_started_due_to_device_gate:南充大区,result\region-five-review-20261109\15-高端餐饮大区

@@ -1,0 +1,82 @@
+﻿target_id,observation_id,evidence_id,fetched_at,promotion_type,raw_text,threshold,face_amount,scope,verification_status
+NULL,1496f32772ba13eeb64500ee,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,好友助力券,NULL,NULL,unknown,observed_not_verified
+NULL,1496f32772ba13eeb64500ee,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,￥2 | 全店满35可用 | 领,35,2,store_order,observed_not_verified
+NULL,1496f32772ba13eeb64500ee,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,￥5 | 全店满79可用 | 领,79,5,store_order,observed_not_verified
+NULL,1496f32772ba13eeb64500ee,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,5aa4c748d652ef4902e4c36b,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,好友助力券,NULL,NULL,unknown,observed_not_verified
+NULL,5aa4c748d652ef4902e4c36b,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,￥2 | 全店满35可用 | 领,35,2,store_order,observed_not_verified
+NULL,5aa4c748d652ef4902e4c36b,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,coupon,￥5 | 全店满79可用 | 领,79,5,store_order,observed_not_verified
+NULL,5aa4c748d652ef4902e4c36b,e17d1a6f0afe443e8774c112b8c8b1e8,2026-11-08T05:01:39+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,a47447760ffbd59ca0e844c8,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,好友助力券,NULL,NULL,unknown,observed_not_verified
+NULL,a47447760ffbd59ca0e844c8,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,￥2 | 全店满35可用 | 领,35,2,store_order,observed_not_verified
+NULL,a47447760ffbd59ca0e844c8,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,￥5 | 全店满79可用 | 领,79,5,store_order,observed_not_verified
+NULL,a47447760ffbd59ca0e844c8,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,cfe8cbd92c3dd1d11a6eb409,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,好友助力券,NULL,NULL,unknown,observed_not_verified
+NULL,cfe8cbd92c3dd1d11a6eb409,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,￥2 | 全店满35可用 | 领,35,2,store_order,observed_not_verified
+NULL,cfe8cbd92c3dd1d11a6eb409,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,coupon,￥5 | 全店满79可用 | 领,79,5,store_order,observed_not_verified
+NULL,cfe8cbd92c3dd1d11a6eb409,5f7371c37f844450ad5c2a49259cd5dd,2026-11-08T05:01:59+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,095e9e91b2c88000a3054895,47f0560a4ac14bf8b7b8c2dec82b73c5,2026-11-08T05:02:45+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,6a495e3fb85cbe5b51c4dc11,47f0560a4ac14bf8b7b8c2dec82b73c5,2026-11-08T05:02:45+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,e43dd0a6f0572c00693ed662,47f0560a4ac14bf8b7b8c2dec82b73c5,2026-11-08T05:02:45+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,236665e8fdd10d22285c8123,753f52683a3d4224a6ef1e3e59171df1,2026-11-08T05:02:56+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,3fea040268403794060428ad,753f52683a3d4224a6ef1e3e59171df1,2026-11-08T05:02:56+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,71b0ea10826b1e63d0c19874,753f52683a3d4224a6ef1e3e59171df1,2026-11-08T05:02:56+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,33e42f123c52047036a21918,e7512d5656c042a7857ce1f4371a6bbe,2026-11-08T05:03:06+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,cf99baf27c464e229a6c24a2,e7512d5656c042a7857ce1f4371a6bbe,2026-11-08T05:03:06+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,33932ac63aff34cbc68d3e40,44daf9fd96eb451ab2837a45343d33de,2026-11-08T05:03:17+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,6ba96374642a19dad0e5a934,e5add013995f4d14a9f6cc43cab2de9a,2026-11-08T05:05:18+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,0e26e6a4f84e4de6bbf63668,d3bd97d04bb64721b1b0ff8008629d1d,2026-11-08T05:05:29+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,7acf44bce10b3b812b170278,d3bd97d04bb64721b1b0ff8008629d1d,2026-11-08T05:05:29+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,344bf00156ab538e2a5835e7,9862b78e7fec49f9aca3e25bf5619df7,2026-11-08T05:05:38+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,6d594a4d78fcb4efabd23423,9862b78e7fec49f9aca3e25bf5619df7,2026-11-08T05:05:38+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+NULL,8810d560e5422e239d66ada7,9862b78e7fec49f9aca3e25bf5619df7,2026-11-08T05:05:38+08:00,full_reduction,全店满减 | 199减10,199,10,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,0ec09c3b55e1f8ed9fcc0dba,b8e82d8ec2fc4ad3a72bbed1f06c1a1f,2026-11-08T05:19:33+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,0ec09c3b55e1f8ed9fcc0dba,b8e82d8ec2fc4ad3a72bbed1f06c1a1f,2026-11-08T05:19:33+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,246e2b132a7755dae6e68a9c,b8e82d8ec2fc4ad3a72bbed1f06c1a1f,2026-11-08T05:19:33+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,246e2b132a7755dae6e68a9c,b8e82d8ec2fc4ad3a72bbed1f06c1a1f,2026-11-08T05:19:33+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,437fceef24448a751388bb3f,b1fb5965f34a42f29bd3c647681f0056,2026-11-08T05:19:57+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,437fceef24448a751388bb3f,b1fb5965f34a42f29bd3c647681f0056,2026-11-08T05:19:57+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,c2c2b2b86726a5dcf1e826df,b1fb5965f34a42f29bd3c647681f0056,2026-11-08T05:19:57+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,c2c2b2b86726a5dcf1e826df,b1fb5965f34a42f29bd3c647681f0056,2026-11-08T05:19:57+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,1efe50e34b3856c90a19657f,e5297f5c3aaf4d9194a7ef3a7219494f,2026-11-08T05:20:20+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,1efe50e34b3856c90a19657f,e5297f5c3aaf4d9194a7ef3a7219494f,2026-11-08T05:20:20+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,8c8cfaf2b243c45e383c0e24,e5297f5c3aaf4d9194a7ef3a7219494f,2026-11-08T05:20:20+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,8c8cfaf2b243c45e383c0e24,e5297f5c3aaf4d9194a7ef3a7219494f,2026-11-08T05:20:20+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,87df29f1e80f3014102e684e,f9e5d9defc754e59911927058618b634,2026-11-08T05:20:41+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,87df29f1e80f3014102e684e,f9e5d9defc754e59911927058618b634,2026-11-08T05:20:41+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,979a1426a0cf18c425d45edb,f9e5d9defc754e59911927058618b634,2026-11-08T05:20:41+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,979a1426a0cf18c425d45edb,f9e5d9defc754e59911927058618b634,2026-11-08T05:20:41+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,a95dcdb61d01325fc8486dcc,f9e5d9defc754e59911927058618b634,2026-11-08T05:20:41+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,a95dcdb61d01325fc8486dcc,f9e5d9defc754e59911927058618b634,2026-11-08T05:20:41+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,6046056559d9b80da0953007,8dad16ade35846d4a7e895d95f89de7a,2026-11-08T05:20:59+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,6046056559d9b80da0953007,8dad16ade35846d4a7e895d95f89de7a,2026-11-08T05:20:59+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,7a7baae24d490c1688d1196a,8dad16ade35846d4a7e895d95f89de7a,2026-11-08T05:20:59+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,7a7baae24d490c1688d1196a,8dad16ade35846d4a7e895d95f89de7a,2026-11-08T05:20:59+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,fb77b25957e388dfd2c6031e,cffd877ce0e84e5681904aece81caa96,2026-11-08T05:23:11+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,fb77b25957e388dfd2c6031e,cffd877ce0e84e5681904aece81caa96,2026-11-08T05:23:11+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,55d8bca9d34b2c60feca47ac,7d48105bee18411ba5e0c7e647876e0c,2026-11-08T05:23:46+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,55d8bca9d34b2c60feca47ac,7d48105bee18411ba5e0c7e647876e0c,2026-11-08T05:23:46+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,95cb71319a2d382994633e71,bc1860beceed48aba5bff5625eee046f,2026-11-08T05:24:23+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,95cb71319a2d382994633e71,bc1860beceed48aba5bff5625eee046f,2026-11-08T05:24:23+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,dc95de19d5355af055e942a5,02bf9d83bf854c0db5986303ace87f61,2026-11-08T05:24:41+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,dc95de19d5355af055e942a5,02bf9d83bf854c0db5986303ace87f61,2026-11-08T05:24:41+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,02c4e3acc99398a8b4077b44,d5f2a1474f6649bea57ee026f62fb11d,2026-11-08T05:26:47+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,02c4e3acc99398a8b4077b44,d5f2a1474f6649bea57ee026f62fb11d,2026-11-08T05:26:47+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,bb2f599ed0d722e2f3ae757d,d5f2a1474f6649bea57ee026f62fb11d,2026-11-08T05:26:47+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,bb2f599ed0d722e2f3ae757d,d5f2a1474f6649bea57ee026f62fb11d,2026-11-08T05:26:47+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,aef9dd68086e40d78435a4de,a3268a93b6dc4dd7bfaf922a34ca7d54,2026-11-08T05:27:07+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,aef9dd68086e40d78435a4de,a3268a93b6dc4dd7bfaf922a34ca7d54,2026-11-08T05:27:07+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,c465ccf3eb5a20eb3aade741,a3268a93b6dc4dd7bfaf922a34ca7d54,2026-11-08T05:27:07+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,c465ccf3eb5a20eb3aade741,a3268a93b6dc4dd7bfaf922a34ca7d54,2026-11-08T05:27:07+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,fdde663a3a5142b7224b5d19,a3268a93b6dc4dd7bfaf922a34ca7d54,2026-11-08T05:27:07+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,fdde663a3a5142b7224b5d19,a3268a93b6dc4dd7bfaf922a34ca7d54,2026-11-08T05:27:07+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,46a2cea1ae1ccbd5bf84122b,ee93cb7b227e47228e305a643ce5188e,2026-11-08T05:27:27+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,46a2cea1ae1ccbd5bf84122b,ee93cb7b227e47228e305a643ce5188e,2026-11-08T05:27:27+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,f7a19641265fe57e70651c24,ee93cb7b227e47228e305a643ce5188e,2026-11-08T05:27:27+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,f7a19641265fe57e70651c24,ee93cb7b227e47228e305a643ce5188e,2026-11-08T05:27:27+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,c36c6a553e6b322a138fbe5a,63fcd1a55f054a21870a9c523fb6b3f2,2026-11-08T05:31:57+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,c36c6a553e6b322a138fbe5a,63fcd1a55f054a21870a9c523fb6b3f2,2026-11-08T05:31:57+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,aeed8e447f900d81b174201d,08ed619f3cb8414ca67633faa1533e67,2026-11-08T05:32:15+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,aeed8e447f900d81b174201d,08ed619f3cb8414ca67633faa1533e67,2026-11-08T05:32:15+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
+4941aca5bf80:成都大区:740,e590e9dc3e08b61126ac6005,08ed619f3cb8414ca67633faa1533e67,2026-11-08T05:32:15+08:00,threshold_offer_unclassified,满25减8,25,8,visible_rule_scope_unverified,observed_not_verified
+4941aca5bf80:成都大区:740,e590e9dc3e08b61126ac6005,08ed619f3cb8414ca67633faa1533e67,2026-11-08T05:32:15+08:00,coupon,￥15 | 全店满45可用 | 分享领,45,15,store_order,observed_not_verified
