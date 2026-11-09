@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "minimum_price_yuan": "1.00",
+  "minimum_discount_ratio": "0.10",
+  "require_original_price": true,
+  "excluded_semantics": [
+    "quantity_limited_display",
+    "multi_buy_unit_display",
+    "new_customer_display",
+    "coupon_or_estimated_not_list_price",
+    "conditional_not_qualified",
+    "delivery_display_unverified",
+    "menu_display_requires_visual_price_review"
+  ],
+  "exclusive_labels": [
+    "首瓶",
+    "首罐",
+    "首听",
+    "首件",
+    "首箱",
+    "首单",
+    "首购",
+    "新客",
+    "新人",
+    "会员专享",
+    "会员价",
+    "专享价",
+    "券后",
+    "领券",
+    "满减",
+    "满赠",
+    "换购",
+    "加价购",
+    "买一送一",
+    "第二件",
+    "第二瓶",
+    "限购",
+    "到手价",
+    "预估"
+  ],
+  "note": "业务异常筛选，不将低价自动认定为市场造假；条件价格仅进审计，不进入主表。"
+}

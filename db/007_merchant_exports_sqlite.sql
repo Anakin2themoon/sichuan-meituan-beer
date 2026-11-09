@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS merchant_export_observations(
+ id TEXT PRIMARY KEY,
+ source_project TEXT NOT NULL,
+ source_sha256 TEXT NOT NULL,
+ source_row INTEGER NOT NULL,
+ city_code TEXT NOT NULL,
+ district_code TEXT NOT NULL,
+ observed_at TEXT NOT NULL,
+ shop_name TEXT NOT NULL,
+ product_name TEXT NOT NULL,
+ beer_classification TEXT NOT NULL,
+ price_raw TEXT,
+ price_amount TEXT,
+ original_price_raw TEXT,
+ sales_raw TEXT,
+ stock_raw TEXT,
+ status_raw TEXT,
+ origin TEXT NOT NULL,
+ qualification TEXT NOT NULL CHECK(qualification='merchant_export_unverified')
+);

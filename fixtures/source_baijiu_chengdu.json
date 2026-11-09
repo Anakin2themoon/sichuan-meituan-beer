@@ -1,0 +1,113 @@
+{
+  "appid": "wxc341b03f979e49ad",
+  "api": "/wxsg/v2/search/globalpage",
+  "keyword": "白酒",
+  "province": "四川省",
+  "city": "成都市",
+  "latitude": 30.657212,
+  "longitude": 104.066541,
+  "fetched_at": "2026-09-11T03:15:32.602Z",
+  "module_count": 10,
+  "product_count": 9,
+  "products": [
+    {
+      "name": "习酒 银质 53度 500ml 酱香型白酒",
+      "store": "美团名酒行",
+      "price": "95",
+      "original_price": "168",
+      "sales": "月售93",
+      "delivery": "68分钟",
+      "spu_id": "19241521389",
+      "sku_id": "32318202075",
+      "image": "https://img.meituan.net/shangouproductapi/f0970357c1609221895f40ecb59acbfa405887.png@250w_80q"
+    },
+    {
+      "name": "二代 五粮春52°浓香型白酒 500ml/瓶",
+      "store": "1919酒类直供（成华天祥街店）",
+      "price": "219",
+      "original_price": "219",
+      "sales": "月售43",
+      "delivery": "37分钟",
+      "spu_id": "25719640064",
+      "sku_id": "48033512925",
+      "image": "http://p0.meituan.net/sgopen/8848b42eeee7253c96a3789dbb7a2b41137634.jpg@250w_80q"
+    },
+    {
+      "name": "郎酒   顺品郎480ml 45度浓酱兼香型白酒",
+      "store": "酒之驿（春熙路店）",
+      "price": "39.9",
+      "original_price": "55",
+      "sales": "月售27",
+      "delivery": "33分钟",
+      "spu_id": "23777403901",
+      "sku_id": "43795221220",
+      "image": "https://img.meituan.net/shangouproductapi/6885137fe032c3f15a200be0b4d07707367376.png@250w_80q"
+    },
+    {
+      "name": "【名酒鉴真】五粮液 第八代浓香型白酒52度500ml（2瓶配1个礼袋）",
+      "store": "歪马送酒（天府广场店）",
+      "price": "759",
+      "original_price": "1059",
+      "sales": "月售25",
+      "delivery": "19分钟",
+      "spu_id": "9750339813",
+      "sku_id": "13431060302",
+      "image": "http://p0.meituan.net/sgopen/ff9f9fbc3ef26b7cc015341ee74fe32c45837.jpg@250w_80q"
+    },
+    {
+      "name": "汾酒 黄盖玻汾 53度清香型白酒475ML",
+      "store": "酒之驿（春熙路店）",
+      "price": "43.9",
+      "original_price": "49",
+      "sales": "月售24",
+      "delivery": "33分钟",
+      "spu_id": "23774715219",
+      "sku_id": "43793799157",
+      "image": "https://img.meituan.net/shangouproductapi/305ba81c42c28b84ba0dbd7fe9edabb9374264.png@250w_80q"
+    },
+    {
+      "name": "剑南春 水晶剑 52度 500ml 浓香型白酒",
+      "store": "美团名酒行",
+      "price": "394.5",
+      "original_price": "528",
+      "sales": "月售100+",
+      "delivery": "68分钟",
+      "spu_id": "19238476344",
+      "sku_id": "32321714571",
+      "image": "https://img.meituan.net/shangouproductapi/e0fa028167422f70341d5330ad9ec785177190.jpg@250w_80q"
+    },
+    {
+      "name": "【名酒鉴真】茅台  飞天酱香型白酒53度500ml",
+      "store": "歪马送酒（天府广场店）",
+      "price": "1729",
+      "original_price": "2299",
+      "sales": "月售37",
+      "delivery": "19分钟",
+      "spu_id": "9750339805",
+      "sku_id": "13431060286",
+      "image": "http://p1.meituan.net/sgopen/45596eb027a3c57c821407bee5716719312213.png@250w_80q"
+    },
+    {
+      "name": "郎酒 45度浓酱兼香型白酒480ml/瓶 经典川派纯粮固态醇厚绵柔宴请口粮酒不兑奖",
+      "store": "松鼠便利(红星路)",
+      "price": "39.9",
+      "original_price": "55.8",
+      "sales": "月售40",
+      "delivery": "44分钟",
+      "spu_id": "25303201620",
+      "sku_id": "47096430200",
+      "image": "http://p1.meituan.net/sgopen/16fd7a695cb7a98aadbba55829ae428e796752.png@250w_80q"
+    },
+    {
+      "name": "红星 56度二锅头酒清香型白酒 新老包装随机 100ml/瓶",
+      "store": "即惠省(春熙路店)",
+      "price": "7.8",
+      "original_price": "14.9",
+      "sales": "月售7",
+      "delivery": "34分钟",
+      "spu_id": "27400876043",
+      "sku_id": "51324852650",
+      "image": "http://p0.meituan.net/sgopen/2922e12b78f1406eb4c53a3cca377eb4478956.jpg@250w_80q"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+fastapi>=0.110,<1
+uvicorn>=0.30,<1
+pydantic>=2,<3
+PyYAML>=6,<7
+tzdata>=2025.2
+# Optional live UI adapter: pip install Appium-Python-Client>=4,<7

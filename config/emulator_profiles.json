@@ -1,0 +1,12 @@
+{
+  "default_profile": "baseline",
+  "profiles": {
+    "baseline": {"gpu": "software", "memory_mb": 4096, "cores": 4},
+    "gpu-auto-trial": {"gpu": "auto", "memory_mb": 4096, "cores": 4},
+    "gpu-host-trial": {"gpu": "host", "memory_mb": 4096, "cores": 4}
+  },
+  "avd": "SichuanMeituan30",
+  "port": 5554,
+  "boot_timeout_seconds": 180,
+  "timezone": "Asia/Shanghai"
+}

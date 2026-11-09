@@ -1,0 +1,35 @@
+package_name: com.sankuai.meituan
+app_version: 12.68.402
+main_activity: com.meituan.android.pt.homepage.activity.MainActivity
+directory_activity: com.sankuai.waimai.store.poi.list.newp.PoiVerticalityHomeActivity
+main_address_id: com.sankuai.meituan:id/address_twoLine_name
+flash_address_id: com.sankuai.meituan:id/jfy
+product_list_id: com.sankuai.meituan:id/n9g
+product_name_id: com.sankuai.meituan:id/uiw
+store_name_id: com.sankuai.meituan:id/poi_card_general_poi_status_store_name
+price_id: com.sankuai.meituan:id/mtk
+delivery_id: com.sankuai.meituan:id/poi_card_general_poi_status_diliver_time
+sales_id: com.sankuai.meituan:id/poi_card_general_poi_status_tv3
+subcategory_id: com.sankuai.meituan:id/sub_item_tv
+beer_subcategory_text: 啤酒
+all_subcategory_text: 全部
+main_stages: [alcohol_retail_main_home]
+directory_stages: [alcohol_flash_directory, alcohol_specialist_category, flash_alcohol_beer_listing, flash_alcohol_beer_scroll, flash_alcohol_catalogue_scroll, native_food_flash_directory, native_food_flash_specialist_category]
+city_address_chain_evidence: [0aaf1f3e1b5e4dde9797e404696dab78, d32a54ca4366414abe05e800cfbc3158]
+card_layout_evidence: 424341aa6f7f4251add1086c800cd4c6
+full_city_coverage_verified: false
+district_header_aliases:
+  '510129': [大邑]
+district_header_alias_evidence: [47e3f097bb35425eb1832242e522bc3d, 3351e2502d13434ba4fc09737dce728b]
+public_food_home_uri: imeituan://www.meituan.com/takeout/homepage
+public_flash_home_uri: imeituan://www.meituan.com/takeout/supermarket/flashbuy/home
+public_flash_home_uri_runtime_supported: false
+food_flash_entry_card_id: com.sankuai.meituan:id/bz9
+food_flash_entry_label_id: com.sankuai.meituan:id/k90
+food_flash_entry_label: 超市便利
+food_flash_entry_evidence: 20cf6613291741d495bd096f5e7744ba
+food_flash_resume_search_activity: com.sankuai.waimai.store.search.ui.GlobalSearchActivity
+food_flash_resume_search_evidence: bb1c616bd5154e3e8ac675ff584f8048
+public_food_home_apk_sha256: 93ea66b85773a7a215f42369087f7ab5b2b948046d77741ca0b5b06c6154d470
+public_food_home_entry_evidence: f4e4b1ef873742bcb03cd4238b744f04
+overseas_main_city_labels: [硅谷]

@@ -1,0 +1,10 @@
+mode: demo
+channels: [flash, food]
+appium_url: http://127.0.0.1:4723
+android_udid: emulator-5554
+minimum_delay_seconds: 4
+max_steps_per_job: 250
+max_scrolls_per_shop: 100
+max_retry_per_screen: 1
+block_keywords: [验证码, 安全验证, 访问受限, 异常请求, 账号异常, 操作过于频繁]
+stop_on_block: true

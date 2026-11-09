@@ -1,0 +1,2 @@
+-r requirements.txt
+uiautomator2==3.7.1

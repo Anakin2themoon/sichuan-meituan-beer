@@ -1,0 +1,32 @@
+package_name: com.sankuai.meituan
+app_version: 12.68.402
+activity: com.meituan.msc.modules.container.MSCActivity
+context_stages: [beer_store_menu_entry]
+menu_stages: [retail_beer_category, retail_beer_back_to_menu, retail_beer_close_variant]
+variant_stages: [retail_beer_variant_dialog, retail_beer_variant_room_temperature, retail_beer_variant_chilled]
+leaf_class: android.widget.TextView
+group_class: android.view.ViewGroup
+list_class: androidx.recyclerview.widget.RecyclerView
+row_class: android.widget.FrameLayout
+header_markers: [综合分, 月售, 美团专送, 商家服务水平]
+header_delivery_labels: [美团专送, 商家自配]
+alternate_header_evidence: 6c15bb06129b4a5d84cd956356faccde
+header_without_service_level_observed: true
+header_without_service_level_evidence: e03bf1ca45954a85b8bdfb07650ee556
+header_without_delivery_observed: true
+header_without_delivery_evidence: b9dc68f59ec7456e96830f07bc150877
+header_delivery_prefix_observed: true
+header_delivery_prefix_evidence: b69e09301ca64349907590d5282d116d
+header_identity_only_observed: true
+header_identity_only_evidence: ab444f1c4655477ea78106ad5e81e8a5
+variant_trigger: 选规格
+cart_label: 加入购物车
+quantity_label: 购买数量
+excluded_price_labels: [券后, 到手价, 预估, 新客价]
+sample_hashes:
+  header: 309eaff87cc7677dfd16bc59c5a994c402d9341b47a6b00d6d66c66f5d2a5991
+  menu: 2ce4a97d37b29d8a626d608803ec816d96774df71a413e42791b71b5816fcb4d
+  variants: 7818e12642296f5e75de3a454589cc72fa79167d65d141a9e00071cd933edc9e
+channel_verified: false
+location_verified: false
+full_menu_verified: false

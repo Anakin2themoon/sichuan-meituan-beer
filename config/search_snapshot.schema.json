@@ -1,0 +1,197 @@
+{
+  "$defs": {
+    "SearchProduct": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "store": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Store",
+          "type": "string"
+        },
+        "price": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price"
+        },
+        "original_price": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Price"
+        },
+        "sales": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sales"
+        },
+        "delivery": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Delivery"
+        },
+        "spu_id": {
+          "anyOf": [
+            {
+              "maxLength": 128,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spu Id"
+        },
+        "sku_id": {
+          "anyOf": [
+            {
+              "maxLength": 128,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sku Id"
+        },
+        "image": {
+          "anyOf": [
+            {
+              "maxLength": 4000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Image"
+        }
+      },
+      "required": [
+        "name",
+        "store"
+      ],
+      "title": "SearchProduct",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "appid": {
+      "maxLength": 100,
+      "minLength": 1,
+      "title": "Appid",
+      "type": "string"
+    },
+    "api": {
+      "maxLength": 1000,
+      "minLength": 1,
+      "title": "Api",
+      "type": "string"
+    },
+    "keyword": {
+      "maxLength": 200,
+      "minLength": 1,
+      "title": "Keyword",
+      "type": "string"
+    },
+    "province": {
+      "maxLength": 100,
+      "minLength": 1,
+      "title": "Province",
+      "type": "string"
+    },
+    "city": {
+      "maxLength": 100,
+      "minLength": 1,
+      "title": "City",
+      "type": "string"
+    },
+    "latitude": {
+      "maximum": 90,
+      "minimum": -90,
+      "title": "Latitude",
+      "type": "number"
+    },
+    "longitude": {
+      "maximum": 180,
+      "minimum": -180,
+      "title": "Longitude",
+      "type": "number"
+    },
+    "fetched_at": {
+      "title": "Fetched At",
+      "type": "string"
+    },
+    "module_count": {
+      "minimum": 0,
+      "title": "Module Count",
+      "type": "integer"
+    },
+    "product_count": {
+      "maximum": 5000,
+      "minimum": 0,
+      "title": "Product Count",
+      "type": "integer"
+    },
+    "products": {
+      "items": {
+        "$ref": "#/$defs/SearchProduct"
+      },
+      "maxItems": 5000,
+      "title": "Products",
+      "type": "array"
+    }
+  },
+  "required": [
+    "appid",
+    "api",
+    "keyword",
+    "province",
+    "city",
+    "latitude",
+    "longitude",
+    "fetched_at",
+    "module_count",
+    "product_count",
+    "products"
+  ],
+  "title": "SearchSnapshot",
+  "type": "object"
+}

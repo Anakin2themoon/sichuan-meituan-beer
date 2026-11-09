@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "merchant_scope": "beer_all_merchants",
+  "keywords": ["啤酒", "精酿", "白啤", "黑啤", "拉格", "IPA"],
+  "preferred_menu_categories": ["啤酒", "精酿", "酒水", "酒类", "饮料", "饮品"],
+  "requested_channels": "all_normally_accessible_meituan_channels",
+  "implemented_channels": ["flash", "food"],
+  "merchant_priority": ["alcohol_retail", "supermarket_or_convenience", "restaurant", "unclassified"],
+  "search_is_exhaustive": false,
+  "only_beer_products_in_platform_export": true
+}

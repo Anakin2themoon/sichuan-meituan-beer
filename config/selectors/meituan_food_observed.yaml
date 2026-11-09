@@ -1,0 +1,54 @@
+channel: food
+package_name: com.sankuai.meituan
+public_city_entry_scope_evidence: 70dcf48469934cbba7f15bf16e81849a
+app_version: 12.68.402
+home_stage: food_public_sampling_location_selected
+home_directory_stages: [food_public_sampling_location_selected, food_directory_scroll_page]
+directory_scroll_id: com.sankuai.meituan:id/nested_scroll_recycler_view
+directory_card_list_id: com.sankuai.meituan:id/future_list_opt
+directory_stages:
+- food_restaurant_directory
+poi_stage: food_chengdu_public_poi_results
+poi_stages: [food_chengdu_public_poi_results, food_public_poi_results]
+home_activity: com.sankuai.waimai.business.page.homepage.TakeoutActivity
+directory_activity: com.sankuai.waimai.business.page.kingkong.KingKongActivity
+poi_activity: com.meituan.msc.modules.container.MSCActivity
+address_id: com.sankuai.meituan:id/txt_address_info
+address_suffix: ，点击可选择地址
+channel_icon_id: com.sankuai.meituan:id/self_pick_waimai_channel_icon
+channel_icon_ids: [com.sankuai.meituan:id/self_pick_waimai_channel_icon, com.sankuai.meituan:id/waimai_channel_icon]
+alternate_channel_icon_evidence: 4edb14963c064a9d8c081d401e625414
+city_dom_scroll_enabled: true
+channel_icon_description: 外卖
+card_class: android.widget.FrameLayout
+leaf_class: android.widget.TextView
+shop_sales_prefix: 月售
+excluded_card_first_text:
+- 附近热卖
+- 堂食店
+- 广告
+- 热销
+delivery_markers:
+- 配送
+- 起送
+poi_row_class: android.view.View
+sample_hashes:
+  home: afd3e510cbdc08fa30ff6edc1a536158ec9fab77b0285b2c95adacb51c00421f
+  directory: c53741829759133c158ce5293abcf2f1ea0fd6ade1eff57d52b362e92f385bc0
+  poi: 894bb771368b3047c701d364aecca2dd57b1167775d4a71f0009f7e6918b5590
+  city_alias_chengdu: f7676498125b4641f7db2f47a25cc4ce6364e99de8d24f2cb5e08569fd93e6e4
+  poi_distance_prefix: 955a88903cb7535475562575105261968f1791f96cf3a0862aff3c2dcb131f5c
+full_menu_verified: false
+full_province_verified: false
+address_input_id: address_input
+address_placeholder: 搜索您的收货地址
+input_class: android.widget.EditText
+city_class: android.view.View
+city_section_marker: 热门城市
+saved_address_marker: 我的收货地址
+saved_address_cancel_id: com.sankuai.meituan:id/ss3
+coupon_close_bounds: '[493,1796][587,1890]'
+coupon_close_evidence: 239758a39894434ebc36c8c2cbfd7311
+observed_city_aliases:
+  北京: '110100'
+  成都: '510100'

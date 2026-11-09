@@ -1,0 +1,6 @@
+{
+  "error_view_ids": ["com.sankuai.meituan:id/child_error_code_view", "com.sankuai.meituan:id/txt_sub_info"],
+  "blocked_codes": ["H403"],
+  "evidence_ids": ["1fac3fe7479e49c497d152f99f2fff47", "86ab12c726f9480baa21efc034c31f0c", "72f268b100504e20ad82157c2f1c6d6a"],
+  "note": "The observed homepage renders the access-error code one character per line. A promotional overlay does not clear that error."
+}

@@ -1,0 +1,16 @@
+PRAGMA journal_mode=WAL;
+CREATE TABLE IF NOT EXISTS areas(code TEXT PRIMARY KEY,name TEXT NOT NULL,parent_code TEXT,level TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS locations(id TEXT PRIMARY KEY,label TEXT NOT NULL,city_code TEXT,district_code TEXT,address TEXT,source TEXT,status TEXT,lat REAL,lon REAL,created_at TEXT);
+CREATE TABLE IF NOT EXISTS shops(id TEXT PRIMARY KEY,channel TEXT NOT NULL CHECK(channel IN ('flash','food')),platform_shop_id TEXT,name TEXT NOT NULL,address TEXT,identity_confidence TEXT,beer_status TEXT,origin TEXT,created_at TEXT);
+CREATE UNIQUE INDEX IF NOT EXISTS uq_shop_id ON shops(channel,platform_shop_id) WHERE platform_shop_id IS NOT NULL;
+CREATE TABLE IF NOT EXISTS discoveries(id INTEGER PRIMARY KEY AUTOINCREMENT,shop_id TEXT NOT NULL REFERENCES shops(id),location_id TEXT REFERENCES locations(id),entrypoint TEXT,observed_at TEXT,origin TEXT,UNIQUE(shop_id,location_id,entrypoint,origin));
+CREATE TABLE IF NOT EXISTS shop_visits(id TEXT PRIMARY KEY,shop_id TEXT REFERENCES shops(id),location_id TEXT REFERENCES locations(id),menu_status TEXT,checked_at TEXT,end_reason TEXT,evidence_id TEXT);
+CREATE TABLE IF NOT EXISTS products(id TEXT PRIMARY KEY,shop_id TEXT NOT NULL REFERENCES shops(id),source_spu_id TEXT,source_sku_id TEXT,name TEXT NOT NULL,brand TEXT,volume_ml INTEGER,pack_count INTEGER,is_bundle INTEGER DEFAULT 0,category TEXT NOT NULL,origin TEXT,created_at TEXT);
+CREATE INDEX IF NOT EXISTS ix_product_shop ON products(shop_id);
+CREATE TABLE IF NOT EXISTS prices(id TEXT PRIMARY KEY,sku_id TEXT NOT NULL REFERENCES products(id),location_id TEXT REFERENCES locations(id),observed_at TEXT,current_price TEXT,list_price TEXT,strikethrough_price TEXT,promo_price TEXT,estimated_checkout_price TEXT,price_per_500ml TEXT,origin TEXT NOT NULL,confidence TEXT);
+CREATE INDEX IF NOT EXISTS ix_price_sku_date ON prices(sku_id,observed_at DESC);
+CREATE TABLE IF NOT EXISTS sales(id TEXT PRIMARY KEY,sku_id TEXT REFERENCES products(id),shop_id TEXT REFERENCES shops(id),location_id TEXT REFERENCES locations(id),observed_at TEXT,raw_text TEXT,scope TEXT,time_window TEXT,exact_value INTEGER,lower_bound INTEGER,origin TEXT);
+CREATE TABLE IF NOT EXISTS jobs(id TEXT PRIMARY KEY,job_type TEXT NOT NULL,channel TEXT,location_id TEXT,status TEXT NOT NULL,config_json TEXT,created_at TEXT,updated_at TEXT,error TEXT);
+CREATE INDEX IF NOT EXISTS ix_jobs_status ON jobs(status,created_at);
+CREATE TABLE IF NOT EXISTS evidence(id TEXT PRIMARY KEY,channel TEXT,device_id TEXT,created_at TEXT,xml_path TEXT,screenshot_path TEXT,sha256 TEXT,block_reason TEXT,source TEXT);
+CREATE TABLE IF NOT EXISTS reviews(id TEXT PRIMARY KEY,type TEXT,entity_id TEXT,reason TEXT,status TEXT,created_at TEXT,resolution TEXT);

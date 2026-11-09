@@ -1,0 +1,144 @@
+{
+  "reviewed_on": "2026-11-06",
+  "end_to_end_sichuan_verified": false,
+  "repositories": [
+    {
+      "repository": "campfire-code/meituan-store-collector",
+      "url": "https://github.com/campfire-code/meituan-store-collector",
+      "reviewed_commit": "06c2b595e937ff37d0ac01fc64232869d1917f32",
+      "commit_date": "2026-10-27",
+      "checkout_folder": "meituan-store-collector",
+      "status": "integrated",
+      "scope": "merchant_product_csv",
+      "assessment": "授权商家商品导出桥接，不能发现任意消费者门店",
+      "checkout_scripts_executed": false,
+      "installed_distribution": null,
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repository": "openatx/uiautomator2",
+      "url": "https://github.com/openatx/uiautomator2",
+      "reviewed_commit": "5d373ad83a94d85ebfd088cacb58d06ac40a00d2",
+      "commit_date": "2026-11-02",
+      "checkout_folder": "openatx__uiautomator2",
+      "status": "integrated",
+      "scope": "readonly_ui_probe",
+      "assessment": "3.7.1只读XML/PNG后端；不含省级采集业务",
+      "checkout_scripts_executed": false,
+      "installed_distribution": "uiautomator2==3.7.1",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repository": "Miscf/Meituan-Spider",
+      "url": "https://github.com/Miscf/Meituan-Spider",
+      "reviewed_commit": "2e0a5c608394691b6cad73b9f86d9e98ee6eb8d5",
+      "commit_date": "2020-04-21",
+      "checkout_folder": "Miscf__Meituan-Spider",
+      "status": "reference_only",
+      "scope": "consumer_shop_metadata",
+      "assessment": "旧版Appium，门店资料/人均金额，无独立LICENSE",
+      "checkout_scripts_executed": false,
+      "installed_distribution": null,
+      "license_files": []
+    },
+    {
+      "repository": "mudiyouyou/waimai-crawler",
+      "url": "https://github.com/mudiyouyou/waimai-crawler",
+      "reviewed_commit": "7d5cc09f987bbcd1c1dbf3b26a7a270c2468eff7",
+      "commit_date": "2017-03-11",
+      "checkout_folder": "mudiyouyou__waimai-crawler",
+      "status": "excluded",
+      "scope": "merchant_orders",
+      "assessment": "商家订单及验证码识别依赖，不是商品标价",
+      "checkout_scripts_executed": false,
+      "installed_distribution": null,
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repository": "qingfusheng/meituanwaimai_Crawler",
+      "url": "https://github.com/qingfusheng/meituanwaimai_Crawler",
+      "reviewed_commit": "189d21a1e18cb95ef3211988796b7ffb4908c9c2",
+      "commit_date": "2022-10-25",
+      "checkout_folder": "qingfusheng__meituanwaimai_Crawler",
+      "status": "excluded",
+      "scope": "browser_crawler",
+      "assessment": "包含验证破解描述，不集成、不执行",
+      "checkout_scripts_executed": false,
+      "installed_distribution": null,
+      "license_files": []
+    },
+    {
+      "repository": "FayeWangCC/MeiTuanSpider",
+      "url": "https://github.com/FayeWangCC/MeiTuanSpider",
+      "reviewed_commit": "9b09b3760871d13b6a848a2fef8f8dd3942f4e49",
+      "commit_date": "2023-04-13",
+      "checkout_folder": "FayeWangCC__MeiTuanSpider",
+      "status": "excluded",
+      "scope": "merchant_analytics",
+      "assessment": "商家运营接口脚本，无全省消费者目录证据，无独立LICENSE",
+      "checkout_scripts_executed": false,
+      "installed_distribution": null,
+      "license_files": []
+    },
+    {
+      "repository": "2JumpSinA/waimai-ops-kit",
+      "url": "https://github.com/2JumpSinA/waimai-ops-kit",
+      "reviewed_commit": "b873ca0d9e966dbefa7edaa44a49abdc4cbe3e5a",
+      "commit_date": "2026-10-23",
+      "checkout_folder": "2JumpSinA__waimai-ops-kit",
+      "status": "reference_only",
+      "scope": "merchant_operations",
+      "assessment": "医药/淘宝闪购商家经营分析，与消费者SKU源不同",
+      "checkout_scripts_executed": false,
+      "installed_distribution": null,
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repository": "oscarka/meituan-cli",
+      "url": "https://github.com/oscarka/meituan-cli",
+      "reviewed_commit": "3e8ccd4155cdab8e752533b0a54b1779894ceb89",
+      "commit_date": "2026-05-07",
+      "checkout_folder": "oscarka__meituan-cli",
+      "status": "reference_only",
+      "scope": "consumer_ui_ordering",
+      "assessment": "加购/结算与验证脚本；README称MIT但无独立LICENSE；菜单缺SKU/地址证据",
+      "checkout_scripts_executed": false,
+      "installed_distribution": null,
+      "license_files": []
+    },
+    {
+      "repository": "felix6328/competitor-app-inspector-mvp",
+      "url": "https://github.com/felix6328/competitor-app-inspector-mvp",
+      "reviewed_commit": "d2ab5a4457bf738998c1c469bb75eedeca87e9e3",
+      "commit_date": "2026-10-20",
+      "checkout_folder": "felix6328__competitor-app-inspector-mvp",
+      "status": "reference_only",
+      "scope": "app_journey_inspection",
+      "assessment": "路径巡检非完整目录/菜单，无独立LICENSE",
+      "checkout_scripts_executed": false,
+      "installed_distribution": null,
+      "license_files": []
+    },
+    {
+      "repository": "ziyuxxs/retail-omnichannel-analysis",
+      "url": "https://github.com/ziyuxxs/retail-omnichannel-analysis",
+      "reviewed_commit": "53ea1d5642237b1bb42ecd6c22432e893d4285c0",
+      "commit_date": "2026-10-07",
+      "checkout_folder": "ziyuxxs__retail-omnichannel-analysis",
+      "status": "reference_only",
+      "scope": "offline_analysis",
+      "assessment": "分析Skill要求自备数据源；无独立LICENSE",
+      "checkout_scripts_executed": false,
+      "installed_distribution": null,
+      "license_files": []
+    }
+  ]
+}

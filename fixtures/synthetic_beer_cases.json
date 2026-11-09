@@ -1,0 +1,13 @@
+{
+ "province":"四川省","city":"成都市","location_label":"虚构采样点，仅用于系统演示","channel":"flash","fetched_at":"2026-11-05T10:00:00+08:00",
+ "products":[
+  {"name":"雪花 勇闯天涯 啤酒 500ml×12听","store":"示例零售店A（非真实）","shop_id":"demo-shop-a","price":"49.90","original_price":"66.00","sales":"月售100+","sku_id":"demo-001"},
+  {"name":"青岛啤酒 330ml×6罐","store":"示例零售店A（非真实）","shop_id":"demo-shop-a","price":"25.80","sales":"月售93","sku_id":"demo-002"},
+  {"name":"百威啤酒 500ml×24听","store":"示例酒水店B（非真实）","shop_id":"demo-shop-b","price":"119.00","sku_id":"demo-003"},
+  {"name":"乌苏啤酒 620ml 单瓶","store":"示例酒水店B（非真实）","shop_id":"demo-shop-b","price":"9.90","sku_id":"demo-004"},
+  {"name":"无醇啤酒 330ml×6听","store":"示例零售店A（非真实）","shop_id":"demo-shop-a","price":"29.00","sku_id":"demo-005"},
+  {"name":"啤酒鸭","store":"示例餐厅C（非真实）","price":"38.00","sku_id":"demo-excluded-1"},
+  {"name":"啤酒杯 500ml","store":"示例餐厅C（非真实）","price":"12.00","sku_id":"demo-excluded-2"},
+  {"name":"白酒 浓香型 500ml","store":"示例零售店A（非真实）","price":"120.00","sku_id":"demo-excluded-3"}
+ ]
+}

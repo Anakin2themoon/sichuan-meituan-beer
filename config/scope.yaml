@@ -1,0 +1,12 @@
+province_code: "510000"
+province_name: 四川省
+scope: all_accessible_shops
+expected_cities: 21
+expected_counties: 183
+channels: [flash, food]
+shop_discovery_filter: null
+product_target: beer
+price_semantics: current_display_price
+sampling: native_app_confirmed_locations
+platform_shop_universe_known: false
+

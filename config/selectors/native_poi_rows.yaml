@@ -1,0 +1,9 @@
+# Native public POI rows observed locally on 2026-11-06.
+# This validates the result-row structure only, not delivery or menu collection.
+app_version: "12.68.402"
+row_class: android.view.ViewGroup
+text_class: android.widget.TextView
+result_stages: [sichuan_native_poi_query, native_poi_results]
+evidence_sha256: 7964045f6c0bc3ee7eae798440cf2dffdf36004821a16b592908a12556348120
+delivery_verified: false
+

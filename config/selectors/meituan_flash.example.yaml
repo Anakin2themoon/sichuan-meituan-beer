@@ -1,0 +1,17 @@
+# Fill locators ONLY after validating a real Appium page_source.xml.
+# No selectors or coordinates are assumed to work with the current app.
+channel: flash
+package_name: ""
+selectors:
+  home: null
+  search_input: null
+  shop_card: null
+  shop_name: null
+  product_card: null
+  product_name: null
+  product_price: null
+  end_of_list: null
+validation:
+  real_ui_verified: false
+  verified_at: null
+  app_version: null

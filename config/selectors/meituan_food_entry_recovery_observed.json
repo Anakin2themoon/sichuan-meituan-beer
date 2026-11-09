@@ -1,0 +1,10 @@
+{
+  "app_version": "12.68.402",
+  "expired_activity": "com.meituan.android.knb.core.StandardKnbActivity",
+  "expired_webview_class": "android.webkit.WebView",
+  "expired_webview_text": "活动结束提示页",
+  "food_entry_description": "外卖",
+  "food_entry_class": "android.view.View",
+  "evidence_ids": ["70cdaef3a064487b8654d88cfed32cd0", "a59a307b7f7d4a4ebb5d4cfd4c68ccc8"],
+  "access_errors_never_recover_automatically": true
+}

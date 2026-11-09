@@ -1,0 +1,43 @@
+channel: food
+package_name: com.sankuai.meituan
+app_version: 12.68.402
+menu_activity: com.sankuai.waimai.business.restaurant.poicontainer.WMRestaurantActivity
+context_stage: first_restaurant_menu_scroll
+context_stages: [first_restaurant_menu_scroll, food_second_shop_menu_context, full_menu_pilot_entry, food_menu_context]
+page_stages:
+- first_restaurant_drinks_menu
+- first_restaurant_drinks_tail
+- food_second_shop_food_category
+- full_menu_pilot_entry
+- food_menu_context
+- food_menu_page
+card_class: android.view.ViewGroup
+leaf_class: android.widget.TextView
+currency:
+- ¥
+add_description_prefix: 增加，已添加
+sales_prefix: 月售
+conditional_labels:
+- 新客价
+excluded_price_labels:
+- 券后
+- 到手价
+- 预估
+- 神券价
+- 会员价
+- 补贴价
+sample_hash: ad104e1863ab45dbc2e1a692a9b3a0b7046a6b58ed9fafbc9b712129c7a9da28
+context_hash: 6d0a5844043b761434cd40fa99b8c060a09f4f47f0f2260586f5cf8a7140bb3e
+full_menu_verified: false
+sku_variants_verified: false
+variant_controls: [选规格, 选套餐]
+category_selected_suffix: '  已选中'
+category_unselected_suffix: '  未选中'
+category_list_xpath: "//*[@class='androidx.recyclerview.widget.RecyclerView'][.//*[@class='android.widget.TextView' and (contains(@content-desc,'  未选中') or contains(@content-desc,'  已选中'))]]"
+product_list_xpath: "//*[@class='androidx.recyclerview.widget.RecyclerView'][.//*[@class='android.widget.TextView' and (contains(@content-desc,'  未选中') or contains(@content-desc,'  已选中'))]]/parent::*/parent::*/parent::*/following-sibling::*//*[@class='androidx.recyclerview.widget.RecyclerView']"
+category_layout_evidence: 1dd3ccb6bfc84f3ea8dc4f2588e6f53d
+outer_scroll_class: android.widget.ScrollView
+selection_summary_prefix: '已选规格：'
+observed_variant_group_labels: [份量, 温度, 甜度, 小料]
+multi_select_label: 多选
+variant_layout_evidence: e7017597b21c4faf8ad140e0b5ff58ca
