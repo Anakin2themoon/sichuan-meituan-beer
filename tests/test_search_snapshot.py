@@ -39,8 +39,15 @@ def test_user_white_spirit_example_is_fixture_and_zero_beer():
     data=json.loads((ROOT/'fixtures/source_baijiu_chengdu.json').read_text(encoding='utf-8'))
     result=import_snapshot(data)
     assert result['origin']=='fixture' and result['received']==9 and result['beer_rows']==0
+    stored=rows('SELECT * FROM search_snapshot_products ORDER BY row_number')
+    assert len(stored)==9
+    assert stored[0]['source_spu_id']=='19241521389'
+    assert stored[0]['source_sku_id']=='32318202075'
+    assert stored[0]['sales_raw']=='月售93' and stored[0]['delivery_raw']=='68分钟'
+    assert all(item['beer_classification']=='non_beer' for item in stored)
     assert build_chengdu_report()['snapshot']['products']==[]
     assert not rows('SELECT * FROM products')
+    assert not rows('SELECT * FROM prices')
 
 
 @pytest.mark.parametrize('mutation',[
